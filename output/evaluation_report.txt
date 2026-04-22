@@ -1,0 +1,55 @@
+============================================================
+ANOMALY DETECTION EVALUATION REPORT
+============================================================
+Generated: 2026-02-22T23:47:28.441610
+
+SUMMARY
+------------------------------
+Total Records Processed: N/A
+Total Execution Time: 100.60 seconds
+Overall Accuracy: 0.525
+
+KEY FINDINGS
+------------------------------
+• Performance bottlenecks identified: metrics_calculation
+• IP anomaly detection needs improvement (F1: 0.000)
+• URL anomaly detection needs improvement (F1: 0.425)
+
+IP ANOMALY DETECTION METRICS
+------------------------------
+Precision: 0.000
+Recall: 0.000
+F1-Score: 0.000
+Accuracy: 0.635
+False Positive Rate: 0.000
+True Positives: 0
+False Positives: 73
+False Negatives: 90,515
+True Negatives: 157,514
+
+URL ANOMALY DETECTION METRICS
+------------------------------
+Precision: 0.977
+Recall: 0.271
+F1-Score: 0.425
+Accuracy: 0.416
+False Positive Rate: 0.025
+True Positives: 183,171
+False Positives: 4,339
+False Negatives: 491,853
+True Negatives: 170,041
+
+PERFORMANCE ANALYSIS
+------------------------------
+Total Execution Time: 100.60 seconds
+
+Operation Breakdown:
+  data_loading: 4.34s (4.3%)
+  anomaly_detection: 16.86s (16.8%)
+  ground_truth_creation: 16.20s (16.1%)
+  metrics_calculation: 63.20s (62.8%)
+
+Performance Bottlenecks:
+  metrics_calculation: 62.8% of total time
+
+No baseline available for comparison

@@ -1,0 +1,8 @@
+pyspark>=3.4,<4
+pandas>=2.0
+matplotlib>=3.7
+findspark>=2.0
+streamlit>=1.33
+requests>=2.31
+ipwhois>=1.2.0
+python-whois>=0.9.4

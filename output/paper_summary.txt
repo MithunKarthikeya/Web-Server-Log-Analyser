@@ -1,0 +1,40 @@
+======================================================================
+ENHANCED ANOMALY DETECTION FOR CONFERENCE PAPER
+======================================================================
+Evaluation Date: 2026-02-23T00:12:39.777723
+Methodology: Enhanced Multi-Feature Anomaly Detection
+
+PERFORMANCE METRICS
+----------------------------------------
+IP-Based Anomaly Detection:
+  Precision: 0.933
+  Recall: 0.863
+  F1-Score: 0.896
+  Accuracy: 0.862
+  False Positive Rate: 0.142
+
+URL-Based Anomaly Detection:
+  Precision: 0.965
+  Recall: 0.736
+  F1-Score: 0.835
+  Accuracy: 0.755
+  False Positive Rate: 0.143
+
+OVERALL PERFORMANCE
+----------------------------------------
+Overall F1-Score: 0.866
+Total Records Processed: 9,910,627
+Total Execution Time: 107.54 seconds
+
+KEY ACHIEVEMENTS
+----------------------------------------
+• Excellent IP anomaly detection (F1: 0.896)
+• Outstanding URL anomaly detection (F1: 0.835)
+
+METHODOLOGY IMPROVEMENTS
+----------------------------------------
+• Enhanced multi-feature anomaly scoring
+• Improved ground truth generation
+• Optimized detection thresholds
+• Comprehensive behavioral analysis
+• Advanced pattern recognition
